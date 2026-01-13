@@ -1,11 +1,18 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Hub Psicologia Scientifica 🧠🔬
 
-  <h1>Built with AI Studio</h2>
+Benvenuti nell'**Hub della Psicologia Scientifica**, un portale interattivo dedicato alla directory delle riviste accademiche internazionali e alla ricerca bibliografica avanzata.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 Funzionalità principali
+- **Directory Riviste**: Elenco curato delle principali testate (APA, Nature, Elsevier) con dati JIF 2024 e SJR.
+- **Motore di Ricerca Custom**: Integrazione con Google CSE (ID: 51af74d34ea074875) ottimizzato per fonti accademiche.
+- **Dashboard Analitica**: Grafici comparativi dell'Impact Factor realizzati con Recharts.
+- **Design Accademico**: Interfaccia pulita, professionale e completamente responsive.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🛠️ Come pubblicare questo sito
+1. Scarica i file.
+2. Caricali su un repository GitHub.
+3. Abilita **GitHub Pages** dalle impostazioni del repository.
 
-</div>
+---
+*Progetto sviluppato per la comunità scientifica e accademica.*
